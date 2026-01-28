@@ -1,0 +1,13 @@
+# Ignore the hidden .terraform directory in EVERY subfolder
+**/.terraform/
+
+# Ignore state files everywhere
+*.tfstate
+*.tfstate.*
+
+# Ignore all variable files in any environment
+**/*.tfvars
+**/*.tfvars.json
+
+# Ignore Mac system files
+**/.DS_Store
