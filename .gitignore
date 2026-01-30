@@ -6,8 +6,8 @@
 *.tfstate.*
 
 # Ignore all variable files in any environment
-**/*.tfvars
-**/*.tfvars.json
+#**/*.tfvars
+#**/*.tfvars.json
 
 # Ignore Mac system files
 **/.DS_Store
